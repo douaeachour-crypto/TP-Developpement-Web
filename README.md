@@ -1,3 +1,5 @@
+https://github.com/user-attachments/assets/723e065a-20d5-4f70-8196-ffce05b5cb9e
+
 # Web Development Projects
 This repository contains my web development projects and practical exercises developed as part of my Software Engineering and Artificial Intelligence studies at ENSA Fès.
 
@@ -43,7 +45,7 @@ A collection of 15 frontend exercises exploring JavaScript interactions and dyna
 **Concepts:** HTML, CSS, JavaScript, DOM manipulation, event handling, localStorage, responsive design.
 
 ### Coffee Shop Website
-https://github.com/user-attachments/assets/723e065a-20d5-4f70-8196-ffce05b5cb9e
+
 A responsive multi-page coffee shop website developed using HTML, CSS, JavaScript, and Bootstrap.
 **Main features:**
 - Responsive navigation
