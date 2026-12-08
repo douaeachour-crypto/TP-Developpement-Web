@@ -24,15 +24,18 @@ Ce QCM contient 5 questions : 3 à choix multiples (cases à cocher) et 2 à cho
 
 **Formulaire rempli :**
 
-![QCM rempli](screenshots/exe1-reponses.png)
+<img width="900" height="984" alt="exe1-reponses" src="https://github.com/user-attachments/assets/f3214129-5802-4030-9828-e8d5be57efea" />
+
 
 **Bouton AFFICHER (corrigé) :**
 
-![Corrigé du QCM](screenshots/exe1-corrige.png)
+<img width="650" height="900" alt="exe1-corrige" src="https://github.com/user-attachments/assets/27a2f456-da37-49e1-9e6c-b30f8b2a7e73" />
+
 
 **Bouton RESULTAT :**
 
-![Résultat du QCM](screenshots/exe1-resultat.png)
+<img width="450" height="300" alt="exe1-resultat" src="https://github.com/user-attachments/assets/b0b98d1b-d67c-4a0d-843d-2be16cbec81f" />
+
 
 ---
 
@@ -40,7 +43,8 @@ Ce QCM contient 5 questions : 3 à choix multiples (cases à cocher) et 2 à cho
 
 Ce formulaire contient un seul champ email. Au clic sur **submit**, la fonction `valideEmail()` teste la saisie avec l'expression régulière `/^[^\s@]+@[^\s@]+\.[^\s@]+$/`. Si l'adresse n'est pas valide, une alerte *« Please enter a valid email address. »* s'affiche.
 
-![Vérification email](screenshots/exe2-email.png)
+<img width="900" height="800" alt="exe2-email" src="https://github.com/user-attachments/assets/baee24d9-610a-4652-b396-b8d5adf22080" />
+
 
 ---
 
@@ -50,11 +54,13 @@ Le tableau de départ est `[8, 3, 12, 1]`. Le bouton **Trier** appelle `sort((a,
 
 **Avant le tri :**
 
-![Avant le tri](screenshots/exe3-avant.png)
+<img width="900" height="800" alt="exe3-avant" src="https://github.com/user-attachments/assets/0cf3fda1-7bde-457d-892e-c34f51f5a030" />
+
 
 **Après le clic sur Trier :**
 
-![Tableau trié](screenshots/exe3-trie.png)
+<img width="900" height="800" alt="exe3-trie" src="https://github.com/user-attachments/assets/08fd23fe-0ec6-4ac1-812f-2ed66a4e290c" />
+
 
 ---
 
@@ -74,8 +80,5 @@ Exemple : 10:45:30 + 8:30:50 + 7:50:40 = **1 jour 3 h 7 min 0 s**
 
 **Avant le clic sur Somme** (les trois temps sont saisis, le total est encore vide) :
 
-![Avant la somme](screenshots/exe4-avant.png)
+<img width="900" height="800" alt="exe4-somme" src="https://github.com/user-attachments/assets/33233297-890a-45a0-81fa-17d3045d4562" />
 
-**Après le clic sur Somme** (le total est calculé) :
-
-![Somme des temps](screenshots/exe4-somme.png)
