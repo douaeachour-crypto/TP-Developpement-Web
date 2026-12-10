@@ -1,35 +1,38 @@
-# 👥 Profils Random User — React
+# Profils Random User — React
 
 Cette application **React** (Vite) affiche des cartes de profils récupérés depuis l'API [Random User](https://randomuser.me/). Chaque carte a des boutons **👍 J'aime** et **👎 Je n'aime pas**, avec leurs **propres compteurs**.
 
-## ✨ Fonctionnalités
+## Fonctionnalités
 
 | Fonctionnalité | Description |
 |---|---|
-| 🌐 API | 12 profils chargés depuis `https://randomuser.me/api/` (photo, nom, âge, ville, pays, email) |
-| 🃏 Cartes | Un composant réutilisable `ProfileCard`, qui reçoit `user` en props |
-| 👍 / 👎 | Boutons Like / Dislike avec un compteur **indépendant sur chaque carte** |
-| 📊 Score | Score = likes − dislikes : vert si positif, rouge si négatif |
-| ↺ Réinitialiser | Remet les compteurs de la carte à 0 |
-| ➕ Charger plus | Ajoute 12 nouveaux profils à la suite |
-| ⚠️ Erreur | Un message et un bouton « Réessayer » si l'API ne répond pas |
+| API | 12 profils chargés depuis `https://randomuser.me/api/` (photo, nom, âge, ville, pays, email) |
+| Cartes | Un composant réutilisable `ProfileCard`, qui reçoit `user` en props |
+| Boutons Like / Dislike avec un compteur **indépendant sur chaque carte** |
+| Score | Score = likes − dislikes : vert si positif, rouge si négatif |
+| Réinitialiser | Remet les compteurs de la carte à 0 |
+| Charger plus | Ajoute 12 nouveaux profils à la suite |
+| Erreur | Un message et un bouton « Réessayer » si l'API ne répond pas |
 
 ---
 
 ## 📸 Captures d'écran
 
 ### 1. Liste des profils
-![Profils](screenshots/1-profils.png)
+<img width="956" height="417" alt="liste" src="https://github.com/user-attachments/assets/edfa1241-4076-4dca-b27f-2d5c5369db43" />
+
 
 ### 2. Likes / Dislikes sur des cartes (compteurs indépendants)
-![Likes](screenshots/2-likes.png)
+<img width="959" height="416" alt="like" src="https://github.com/user-attachments/assets/6c11c8db-d72a-4c4a-8567-b38cb88492b4" />
+
 
 ### 3. Après « Charger plus de profils »
-![Charger plus](screenshots/3-charger-plus.png)
+<img width="959" height="413" alt="charger" src="https://github.com/user-attachments/assets/322b98ee-2f94-4f27-8959-f78f62b04adc" />
+
 
 ---
 
-## 🗂️ Structure du projet
+## Structure du projet
 
 ```
 profiles-react/
@@ -52,7 +55,7 @@ profiles-react/
 - **`key={user.id}`** : React utilise cet identifiant unique (`login.uuid` de l'API) pour savoir quelle carte est laquelle. Les compteurs restent ainsi sur la bonne carte quand on charge plus de profils.
 - **Charger plus** : `setUsers(prev => [...prev, ...newUsers])` ajoute les nouveaux profils sans effacer les anciens.
 
-## ▶️ Lancer le projet
+## Lancer le projet
 
 ```bash
 cd profiles-react
@@ -62,6 +65,6 @@ npm run dev
 
 Puis ouvrir `http://localhost:5173`.
 
-## 🛠️ Technologies
+## Technologies
 
 React 19 · Vite · JavaScript (JSX) · CSS · API Random User
