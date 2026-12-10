@@ -1,0 +1,190 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: #eef2ff;
+  color: #1f2937;
+}
+
+.app {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+header h1 {
+  color: #2563eb;
+  font-size: 2.1rem;
+}
+
+header p {
+  color: #6b7280;
+  margin-top: 4px;
+}
+
+/* ---------- Grille de cartes ---------- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 22px 16px;
+  text-align: center;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(37, 99, 235, 0.18);
+}
+
+.card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #dbeafe;
+}
+
+.card h2 {
+  font-size: 1.15rem;
+  margin-top: 12px;
+}
+
+.age {
+  color: #2563eb;
+  font-weight: 600;
+  margin: 2px 0 8px;
+}
+
+.info {
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin: 2px 0;
+  word-break: break-all;
+}
+
+/* ---------- Like / Dislike ---------- */
+.buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.buttons button {
+  border: none;
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.1s;
+}
+
+.buttons button:active {
+  transform: scale(0.92);
+}
+
+.like {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.like:hover {
+  background: #bbf7d0;
+}
+
+.dislike {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.dislike:hover {
+  background: #fecaca;
+}
+
+.score {
+  margin-top: 10px;
+  font-weight: 700;
+  color: #6b7280;
+}
+
+.score.positive {
+  color: #15803d;
+}
+
+.score.negative {
+  color: #b91c1c;
+}
+
+.reset {
+  margin-top: 8px;
+  border: none;
+  background: none;
+  color: #6b7280;
+  font-size: 0.8rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* ---------- Bas de page ---------- */
+.more-btn {
+  display: block;
+  margin: 30px auto 0;
+  padding: 12px 26px;
+  border: none;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.more-btn:hover {
+  background: #1d4ed8;
+}
+
+.loading {
+  text-align: center;
+  margin-top: 30px;
+  color: #6b7280;
+}
+
+.error {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.error button {
+  border: none;
+  background: #b91c1c;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
