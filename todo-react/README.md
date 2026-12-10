@@ -1,16 +1,8 @@
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+<img width="1000" height="760" alt="1-vide" src="https://github.com/user-attachments/assets/5c3eb031-313f-4044-ac65-08a985fc5c96" />
+<img width="1000" height="760" alt="2-erreur" src="https://github.com/user-attachments/assets/c152471b-f618-43e7-bb38-d1199883422a" />
+<img width="1000" height="760" alt="3-liste" src="https://github.com/user-attachments/assets/68d5e2a3-c553-4b45-8ed8-4d5f9cd7759d" />
+<img width="1000" height="760" alt="4-terminees" src="https://github.com/user-attachments/assets/ce0d35cb-7be8-455c-85fa-d2996874cda3" />
+<img width="1000" height="760" alt="5-filtre-a-faire" src="https://github.com/user-attachments/assets/d9cf0030-1857-44a1-8329-0e3cec904970" />
+<img width="1000" height="760" alt="6-filtre-terminees" src="https://github.com/user-attachments/assets/c5628b58-7d58-4150-b6e3-855b19819eaf" />
+<img width="1000" height="760" alt="7-modification" src="https://github.com/user-attachments/assets/c2f80757-37cf-4a74-bc67-de65277d90ee" />
+<img width="1000" height="760" alt="8-apres-rechargement" src="https://github.com/user-attachments/assets/f36bbdaa-af07-4fb9-b5cd-bfe096854ad7" />
